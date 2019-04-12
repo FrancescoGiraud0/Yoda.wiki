@@ -16,19 +16,19 @@
 
 ## **Technologies**
 >We used a programmable board, **Arduino**, to control **motors** and receive data from the **accelerometer**.
-![Arduino][https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/arduino-icon.png]
-![Accelerometro][https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/accelerometro.jpg]
+![Arduino](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/arduino-icon.png)
+![Accelerometro](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/accelerometro.jpg)
 
 >To recognize color received from the camera and make the biggest part of **computations**, we used a single-board computer called **Raspberry Pi**, in particular 3b+ model, because it’s a **small, portable pc** with a micro-processor able to **run an operating system**, we used **Raspbian**, and be mounted on the **YODA** for his small dimensions.
 
-![Raspberry Pi][https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/rasp.jpg]
+![Raspberry Pi](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/rasp.jpg)
 
 ## **The Developement of the Project**
 >Firs of all, we **brainstormed**, with our professors and some IIT members, to choose the **best ideas**, then we created the various programs separately.     
 >Once working, we have merged everything in the robot and **optimized programs** so that they could **work together** as best as they could.
 
 >This is the **result**:
-![YODA]LINK]
+![YODA](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/AAAA.jpg)
 
 ## **What have we Learned?**
 >We have learned to **work as a team**, in fact we helped each other in all the phases of this project; we also acquired new **skills** in the computer science field, in fact we programmed using an **high level programming language** that we never used before: **Python**.
