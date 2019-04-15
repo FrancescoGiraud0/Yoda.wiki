@@ -1,6 +1,7 @@
 ## **The Project**
 >Y.O.D.A. (Yoda Object Detector and Avoider) is a robot able to **follow colorful object** and **avoid obstacles** while moving.
->Our teamwork started with the help of the  **IIT (_Italian Institute of Technology_)**, in fact we used part of their guided robot and programs to build an **improved version** of them with other sensors like accelerometer and a **camera**.
+>Our teamwork started with the help of the  **IIT (_Italian Institute of Technology_)**, in fact we used parts of their 
+remote-controlled rover and example programs to build an **improved version** of them with other sensors like **lidar** and a **camera**.
 
 ## **Aims of the Project**
 >We aimed to create a robot able to **follow** every type of object by his color and avoiding objects. 
@@ -14,14 +15,19 @@
 
 ## **Technologies**
 >We used a programmable board, **Arduino**, to control **motors**.
+
 ![Arduino](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/Arduino.jpg)
 
->The logic part of the robot is a **Raspberry Pi model 3B**, that control send instructions to arduino
+>The robot can detect obstacle around itself (and avoid them) thanks to a [RPLidar A2](http://www.slamtec.com/en/Lidar/A2).
+
+<img src="https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/lidar.png" width=250 height=200></img>
+
+>The "brain" of the robot is a **Raspberry Pi model 3B**, it collects data from lidar, processes frames from the camera and send instructions to Arduino.
 
 ![Raspberry Pi](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/rasp.jpg)
 
 ## **The Developement of the Project**
->Firs of all, we **brainstormed**, with our professors and some IIT members, to choose the **best ideas**, then we created two programs, one just to avoid obstacle with Lidar and one just to follow the colored object.     
+>Firs of all, we **brainstormed** with our professors and some IIT members, to choose the **best ideas**, then we created two programs for the robot, one just to avoid obstacle with Lidar and one just to follow a colored object.     
 >Once working, we have merged everything in the robot and **optimized programs** so that they could **work together** as best as they could.
 
 >This is the **result**:
