@@ -14,7 +14,7 @@
 
 ## **Technologies**
 >We used a programmable board, **Arduino**, to control **motors**.
-![Arduino](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/arduino-icon.png)
+![Arduino](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/Arduino.jpg)
 
 >The logic part of the robot is a **Raspberry Pi model 3B**, that control send instructions to arduino
 
