@@ -5,9 +5,9 @@ remote-controlled rover and example programs to build an **improved version** of
 
 ## **Aims of the Project**
 >The aims of the project are:
-    * learn how to use [Lidar's library](https://rplidar.readthedocs.io/en/latest/) with python;
-    * learn how to use [OpenCV library](https://opencv.org/);
-So we thought of creating a robot that use these technologies.
+* learn how to use [Lidar's library](https://rplidar.readthedocs.io/en/latest/) with python;
+* learn how to use [OpenCV library](https://opencv.org/);
+>So we thought of creating a robot that use these technologies.
 
 ## **The Team**
 > Our team is composed of four people:
