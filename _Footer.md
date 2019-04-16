@@ -27,7 +27,7 @@ remote-controlled rover and example programs to build an **improved version** of
 ![Raspberry Pi](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/rasp.jpg)
 
 >To recognize color and analyze camera's frame we used "OpenCV", a software library  mainly aimed at real-time computer vision.
-![YODA](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/yodaPhoto.png)
+![YODA](https://github.com/FrancescoGiraud0/Yoda/blob/master/Wiki/img/logoOpencv.png)
 
 ## **The Developement of the Project**
 >Firs of all, we **brainstormed** with our professors and some IIT members, to choose the **best ideas**, then we created two programs for the robot, one just to avoid obstacle with Lidar and one just to follow a colored object.     
