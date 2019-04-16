@@ -4,7 +4,10 @@
 remote-controlled rover and example programs to build an **improved version** of them with other sensors like **lidar** and a **camera**.
 
 ## **Aims of the Project**
->We aimed to create a robot able to **follow** every type of object by his color and avoiding objects. 
+>The aims of the project are:
+    * learn how to use [Lidar's library](https://rplidar.readthedocs.io/en/latest/) with python;
+    * learn how to use [OpenCV library](https://opencv.org/);
+So we thought of creating a robot that use these technologies.
 
 ## **The Team**
 > Our team is composed of four people:
